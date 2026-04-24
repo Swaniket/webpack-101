@@ -69,3 +69,4 @@
 
 - Bundle Analyzer available at `http://127.0.0.1:8888/`
 - Refer to this git repo for the webpack starter template
+- Following this youtube video: https://www.youtube.com/watch?v=IZGNcSuwBZs
